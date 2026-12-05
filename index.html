@@ -71,25 +71,29 @@ section h2,section p,section .boton{position:relative;z-index:1}
 }
 	section h1{font-size:2.6rem}
 	
-	/* COSTADOS */
-.ramo use{display:none}
-.ramo{
-  background:url("lado-cartuchos.svg") left center/contain no-repeat;
-  width:80px;
-  height:120px;
-  margin-top:-60px;
-}
+	
 
 /* CENTRO REALISTA */
 .flor use{display:none}
 .flor{background:url("centro_op1.png") center/contain no-repeat}
 .flor.grande{width:190px;height:207px}
 
-	/* ACOMODAR FLORES DE LOS LADOS */
-
+	/* FLORES DE LOS LADOS */
+html,body{overflow-x:hidden}
+section{overflow:hidden}
+.ramo use{display:none}
+.ramo{
+  background:url("lado-cartuchos.svg") !important;
+  background-position:left center !important;
+  background-size:62px auto !important;
+  background-repeat:space !important;
+  width:62px !important;
+  height:90% !important;
+  top:5% !important;
+  margin-top:0 !important;
 }
-.ramo.izq{left:calc(50% - 50vw - 12px) !important}
-.ramo.der{right:calc(50% - 50vw - 12px) !important}
+.ramo.izq{left:0 !important}
+.ramo.der{right:0 !important}
 	
 </style>
 </head>
